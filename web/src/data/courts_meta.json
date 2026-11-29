@@ -54,7 +54,7 @@
               "label": "Comarca (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID interno da comarca. Backend: cdComarca (single-value, nao aceita lista).",
+              "help": "ID interno da comarca. Backend: cdComarca (single-value, não aceita lista).",
               "type": "text",
               "default": ""
             },
@@ -72,7 +72,7 @@
               "label": "Numero do recurso",
               "required": false,
               "advanced": false,
-              "help": "Numero do recurso.",
+              "help": "Número do recurso.",
               "type": "text",
               "default": ""
             },
@@ -81,7 +81,7 @@
               "label": "Orgao julgador (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID(s) interno(s) do orgao julgador. Backend: secoesTreeSelection.values (CSV).",
+              "help": "ID(s) interno(s) do órgão julgador. Backend: secoesTreeSelection.values (CSV).",
               "type": "tree",
               "tree": {
                 "endpoint": "cjsg",
@@ -141,7 +141,7 @@
               "label": "Publicacao - fim",
               "required": false,
               "advanced": false,
-              "help": "Intervalo de publicacao, nos mesmos formatos.",
+              "help": "Intervalo de publicação, nos mesmos formatos.",
               "type": "date",
               "format": "DD/MM/AAAA",
               "default": ""
@@ -161,7 +161,7 @@
               "label": "Dividir intervalos longos automaticamente",
               "required": false,
               "advanced": true,
-              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por cd_acordao. Veja a secao \"Auto-chunking\" abaixo.",
+              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por cd_acordao. Veja a seção \"Auto-chunking\" abaixo.",
               "type": "checkbox",
               "default": true
             }
@@ -221,7 +221,7 @@
               "label": "Comarca (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID interno da comarca. Backend: cdComarca (single-value, nao aceita lista).",
+              "help": "ID interno da comarca. Backend: cdComarca (single-value, não aceita lista).",
               "type": "text",
               "default": ""
             },
@@ -239,7 +239,7 @@
               "label": "Numero do recurso",
               "required": false,
               "advanced": false,
-              "help": "Numero do recurso.",
+              "help": "Número do recurso.",
               "type": "text",
               "default": ""
             },
@@ -248,7 +248,7 @@
               "label": "Orgao julgador (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID(s) interno(s) do orgao julgador. Backend: secoesTreeSelection.values (CSV).",
+              "help": "ID(s) interno(s) do órgão julgador. Backend: secoesTreeSelection.values (CSV).",
               "type": "tree",
               "tree": {
                 "endpoint": "cjsg",
@@ -308,7 +308,7 @@
               "label": "Publicacao - fim",
               "required": false,
               "advanced": false,
-              "help": "Intervalo de publicacao, nos mesmos formatos.",
+              "help": "Intervalo de publicação, nos mesmos formatos.",
               "type": "date",
               "format": "DD/MM/AAAA",
               "default": ""
@@ -328,7 +328,7 @@
               "label": "Dividir intervalos longos automaticamente",
               "required": false,
               "advanced": true,
-              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por cd_acordao. Veja a secao \"Auto-chunking\" abaixo.",
+              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por cd_acordao. Veja a seção \"Auto-chunking\" abaixo.",
               "type": "checkbox",
               "default": true
             }
@@ -388,7 +388,7 @@
               "label": "Comarca (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID interno da comarca. Backend: cdComarca (single-value, nao aceita lista).",
+              "help": "ID interno da comarca. Backend: cdComarca (single-value, não aceita lista).",
               "type": "text",
               "default": ""
             },
@@ -406,7 +406,7 @@
               "label": "Numero do recurso",
               "required": false,
               "advanced": false,
-              "help": "Numero do recurso.",
+              "help": "Número do recurso.",
               "type": "text",
               "default": ""
             },
@@ -415,7 +415,7 @@
               "label": "Orgao julgador (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID(s) interno(s) do orgao julgador. Backend: secoesTreeSelection.values (CSV).",
+              "help": "ID(s) interno(s) do órgão julgador. Backend: secoesTreeSelection.values (CSV).",
               "type": "tree",
               "tree": {
                 "endpoint": "cjsg",
@@ -475,7 +475,7 @@
               "label": "Publicacao - fim",
               "required": false,
               "advanced": false,
-              "help": "Intervalo de publicacao, nos mesmos formatos.",
+              "help": "Intervalo de publicação, nos mesmos formatos.",
               "type": "date",
               "format": "DD/MM/AAAA",
               "default": ""
@@ -495,7 +495,7 @@
               "label": "Dividir intervalos longos automaticamente",
               "required": false,
               "advanced": true,
-              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por cd_acordao. Veja a secao \"Auto-chunking\" abaixo.",
+              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por cd_acordao. Veja a seção \"Auto-chunking\" abaixo.",
               "type": "checkbox",
               "default": true
             }
@@ -824,7 +824,7 @@
               "label": "Comarca (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID interno da comarca. Backend: cdComarca (single-value, nao aceita lista).",
+              "help": "ID interno da comarca. Backend: cdComarca (single-value, não aceita lista).",
               "type": "text",
               "default": ""
             },
@@ -842,7 +842,7 @@
               "label": "Numero do recurso",
               "required": false,
               "advanced": false,
-              "help": "Numero do recurso.",
+              "help": "Número do recurso.",
               "type": "text",
               "default": ""
             },
@@ -851,7 +851,7 @@
               "label": "Orgao julgador (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID(s) interno(s) do orgao julgador. Backend: secoesTreeSelection.values (CSV).",
+              "help": "ID(s) interno(s) do órgão julgador. Backend: secoesTreeSelection.values (CSV).",
               "type": "tree",
               "tree": {
                 "endpoint": "cjsg",
@@ -911,7 +911,7 @@
               "label": "Publicacao - fim",
               "required": false,
               "advanced": false,
-              "help": "Intervalo de publicacao, nos mesmos formatos.",
+              "help": "Intervalo de publicação, nos mesmos formatos.",
               "type": "date",
               "format": "DD/MM/AAAA",
               "default": ""
@@ -931,7 +931,7 @@
               "label": "Dividir intervalos longos automaticamente",
               "required": false,
               "advanced": true,
-              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por cd_acordao. Veja a secao \"Auto-chunking\" abaixo.",
+              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por cd_acordao. Veja a seção \"Auto-chunking\" abaixo.",
               "type": "checkbox",
               "default": true
             }
@@ -1609,7 +1609,7 @@
               "label": "Comarca (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID interno da comarca. Backend: cdComarca (single-value, nao aceita lista).",
+              "help": "ID interno da comarca. Backend: cdComarca (single-value, não aceita lista).",
               "type": "text",
               "default": ""
             },
@@ -1627,7 +1627,7 @@
               "label": "Numero do recurso",
               "required": false,
               "advanced": false,
-              "help": "Numero do recurso.",
+              "help": "Número do recurso.",
               "type": "text",
               "default": ""
             },
@@ -1636,7 +1636,7 @@
               "label": "Orgao julgador (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID(s) interno(s) do orgao julgador. Backend: secoesTreeSelection.values (CSV).",
+              "help": "ID(s) interno(s) do órgão julgador. Backend: secoesTreeSelection.values (CSV).",
               "type": "tree",
               "tree": {
                 "endpoint": "cjsg",
@@ -1696,7 +1696,7 @@
               "label": "Publicacao - fim",
               "required": false,
               "advanced": false,
-              "help": "Intervalo de publicacao, nos mesmos formatos.",
+              "help": "Intervalo de publicação, nos mesmos formatos.",
               "type": "date",
               "format": "DD/MM/AAAA",
               "default": ""
@@ -1716,7 +1716,7 @@
               "label": "Dividir intervalos longos automaticamente",
               "required": false,
               "advanced": true,
-              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por cd_acordao. Veja a secao \"Auto-chunking\" abaixo.",
+              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por cd_acordao. Veja a seção \"Auto-chunking\" abaixo.",
               "type": "checkbox",
               "default": true
             }
@@ -1829,6 +1829,15 @@
               "type": "date",
               "format": "DD/MM/AAAA",
               "default": ""
+            },
+            {
+              "name": "auto_chunk",
+              "label": "Dividir intervalos longos automaticamente",
+              "required": false,
+              "advanced": true,
+              "help": null,
+              "type": "checkbox",
+              "default": true
             }
           ]
         }
@@ -2087,7 +2096,7 @@
               "label": "Julgamento - fim",
               "required": false,
               "advanced": false,
-              "help": "DD/MM/YYYY, DD-MM-YYYY, YYYY-MM-DD, YYYY/MM/DD, date ou datetime. Convertido para YYYY-MM-DD antes do envio ao backend. O backend filtra por uma data interna de disponibilizacao (nao por dt_ementa); o cliente aplica um post-filter local sobre data_julgamento para garantir que a janela pedida bate com o que e devolvido (refs #195).",
+              "help": "DD/MM/YYYY, DD-MM-YYYY, YYYY-MM-DD, YYYY/MM/DD, date ou datetime. Convertido para DD/MM/YYYY antes do envio ao backend. O backend filtra por uma data interna de disponibilização (não por dt_ementa); o cliente aplica um post-filter local sobre data_julgamento para garantir que a janela pedida bate com o que é devolvido (refs #195).",
               "type": "date",
               "format": "DD/MM/AAAA",
               "default": ""
@@ -2101,6 +2110,15 @@
               "type": "date",
               "format": "DD/MM/AAAA",
               "default": ""
+            },
+            {
+              "name": "auto_chunk",
+              "label": "Dividir intervalos longos automaticamente",
+              "required": false,
+              "advanced": true,
+              "help": null,
+              "type": "checkbox",
+              "default": true
             }
           ]
         }
@@ -2374,7 +2392,7 @@
               "label": "Competencia",
               "required": false,
               "advanced": false,
-              "help": "\"1\" civel / \"2\" criminal / \"3\" fazendaria (so na Turma Recursal). None (default) usa a primeira competencia do form da origem: \"1\" na 2a instancia, no Alcada Civel e na Turma Recursal, \"2\" no Alcada Criminal. O Conselho da Magistratura nao tem competencia: deixe None. Backend: cmbCompetencia.",
+              "help": "\"1\" cível / \"2\" criminal / \"3\" fazendária (só na Turma Recursal). None (default) usa a primeira competência do form da origem: \"1\" na 2a instância, no Alçada Cível e na Turma Recursal, \"2\" no Alçada Criminal. O Conselho da Magistratura não tem competência: deixe None. Backend: cmbCompetencia.",
               "type": "select",
               "options": [
                 "1",
@@ -2388,7 +2406,7 @@
               "label": "Magistrado codigo",
               "required": false,
               "advanced": false,
-              "help": "IDs internos do magistrado, separados por virgula. Backend: hfCodMags.",
+              "help": "IDs internos do magistrado, separados por vírgula. Backend: hfCodMags.",
               "type": "text",
               "default": ""
             },
@@ -2397,7 +2415,7 @@
               "label": "Orgao codigo",
               "required": false,
               "advanced": false,
-              "help": "IDs internos do orgao julgador, separados por virgula. Backend: hfCodOrgs.",
+              "help": "IDs internos do órgão julgador, separados por vírgula. Backend: hfCodOrgs.",
               "type": "text",
               "default": ""
             },
@@ -2406,7 +2424,7 @@
               "label": "Origem",
               "required": false,
               "advanced": false,
-              "help": "\"1\" 2a instancia (default) / \"2\" Tribunal de Alcada Civel / \"3\" Tribunal de Alcada Criminal / \"4\" Turma Recursal / \"5\" Conselho da Magistratura. Backend: cmbOrigem.",
+              "help": "\"1\" 2a instância (default) / \"2\" Tribunal de Alçada Cível / \"3\" Tribunal de Alçada Criminal / \"4\" Turma Recursal / \"5\" Conselho da Magistratura. Backend: cmbOrigem.",
               "type": "select",
               "options": [
                 "1",
@@ -2422,7 +2440,7 @@
               "label": "Tipo acordao",
               "required": false,
               "advanced": false,
-              "help": "Inclui acordaos. Default True. Backend: chkAcordao.",
+              "help": "Inclui acórdãos. Default True. Backend: chkAcordao.",
               "type": "checkbox",
               "default": true
             },
@@ -2431,7 +2449,7 @@
               "label": "Tipo monocratica",
               "required": false,
               "advanced": false,
-              "help": "Inclui decisoes monocraticas. Default True. Backend: chkDecMon.",
+              "help": "Inclui decisões monocráticas. Default True. Backend: chkDecMon.",
               "type": "checkbox",
               "default": true
             },
@@ -2440,7 +2458,7 @@
               "label": "Ano fim",
               "required": false,
               "advanced": false,
-              "help": "Ano de julgamento. **Granularidade anual e o unico filtro de data exposto pelo backend ASPX** - use estes em vez de data_julgamento_*. None usa o ano mais recente que o form da origem oferece: o corrente, ou 1998 nos Tribunais de Alcada, que vao de 1975 a 1998. So ano_fim informado: ano_inicio vira o ano mais antigo da origem (1975). ano_inicio posterior a ano_fim levanta ValidationError. Backend: cmbAnoInicio / cmbAnoFim.",
+              "help": "Ano de julgamento. **Granularidade anual é o único filtro de data exposto pelo backend ASPX** - use estes em vez de data_julgamento_*. None usa o ano mais recente que o form da origem oferece: o corrente, ou 1998 nos Tribunais de Alçada, que vão de 1975 a 1998. Só ano_fim informado: ano_inicio vira o ano mais antigo da origem (1975). ano_inicio posterior a ano_fim levanta ValidationError. Backend: cmbAnoInicio / cmbAnoFim.",
               "type": "date",
               "format": "DD/MM/AAAA",
               "default": ""
@@ -3078,7 +3096,7 @@
               "label": "Comarca (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID interno da comarca (um so).",
+              "help": "ID interno da comarca (um só).",
               "type": "text",
               "default": ""
             },
@@ -3096,7 +3114,7 @@
               "label": "Numero do recurso",
               "required": false,
               "advanced": false,
-              "help": "Numero do recurso (o processo das linhas do resultado), com ou sem mascara. Backend: dados.nuProcOrigem.",
+              "help": "Número do recurso (o processo das linhas do resultado), com ou sem máscara. Backend: dados.nuProcOrigem.",
               "type": "text",
               "default": ""
             },
@@ -3105,7 +3123,7 @@
               "label": "Orgao julgador (ID interno)",
               "required": false,
               "advanced": false,
-              "help": "ID(s) interno(s) do orgao julgador.",
+              "help": "ID(s) interno(s) do órgão julgador.",
               "type": "tree",
               "tree": {
                 "endpoint": "cjsg",
@@ -3202,7 +3220,7 @@
               "label": "Numero do processo (CNJ)",
               "required": false,
               "advanced": false,
-              "help": "Numero CNJ formatado para filtrar uma instancia especifica. Normalizado via clean_cnj antes do envio.",
+              "help": "Número CNJ formatado para filtrar uma instância especifica. Normalizado via clean_cnj antes do envio.",
               "type": "text",
               "default": ""
             },
@@ -3211,7 +3229,7 @@
               "label": "Vara",
               "required": false,
               "advanced": false,
-              "help": "ID(s) internos de vara, no formato em arvore do eSAJ (ex.: \"1-1-1\"). Backend: varasTreeSelection.values (CSV).",
+              "help": "ID(s) internos de vara, no formato em árvore do eSAJ (ex.: \"1-1-1\"). Backend: varasTreeSelection.values (CSV).",
               "type": "tree",
               "tree": {
                 "endpoint": "cjpg",
@@ -3245,7 +3263,7 @@
               "label": "Dividir intervalos longos automaticamente",
               "required": false,
               "advanced": true,
-              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por id_processo. Veja a secao \"Auto-chunking\" abaixo.",
+              "help": "Default True. Quando o intervalo data_julgamento_* excede 1 ano, divide internamente em janelas, baixa cada uma e concatena com dedup por id_processo. Veja a seção \"Auto-chunking\" abaixo.",
               "type": "checkbox",
               "default": true
             }

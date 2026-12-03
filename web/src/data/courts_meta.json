@@ -2228,6 +2228,15 @@
               "type": "date",
               "format": "DD/MM/AAAA",
               "default": ""
+            },
+            {
+              "name": "auto_chunk",
+              "label": "Dividir intervalos longos automaticamente",
+              "required": false,
+              "advanced": true,
+              "help": null,
+              "type": "checkbox",
+              "default": true
             }
           ]
         }

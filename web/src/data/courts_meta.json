@@ -104,6 +104,15 @@
               "default": "T"
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam; com auto_chunk, cada janela vai para a sua parte da pasta, e a janela completa não é pedida de novo. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "tipo_decisao",
               "label": "Tipo de decisao",
               "required": false,
@@ -269,6 +278,15 @@
                 "R"
               ],
               "default": "T"
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam; com auto_chunk, cada janela vai para a sua parte da pasta, e a janela completa não é pedida de novo. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
             },
             {
               "name": "tipo_decisao",
@@ -438,6 +456,15 @@
               "default": "T"
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam; com auto_chunk, cada janela vai para a sua parte da pasta, e a janela completa não é pedida de novo. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "tipo_decisao",
               "label": "Tipo de decisao",
               "required": false,
@@ -600,6 +627,15 @@
               "default": ""
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Sem o total no portal, a retomada não avisa de total que mudou. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "secretaria",
               "label": "Secretaria",
               "required": false,
@@ -691,6 +727,15 @@
               "required": false,
               "advanced": false,
               "help": null,
+              "type": "text",
+              "default": ""
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
               "type": "text",
               "default": ""
             },
@@ -874,6 +919,15 @@
               "default": "T"
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam; com auto_chunk, cada janela vai para a sua parte da pasta, e a janela completa não é pedida de novo. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "tipo_decisao",
               "label": "Tipo de decisao",
               "required": false,
@@ -979,6 +1033,15 @@
               "help": "Pesquisa no espelho do acórdão. Default True. Backend: espelho.",
               "type": "checkbox",
               "default": true
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
             },
             {
               "name": "sinonimos",
@@ -1154,6 +1217,15 @@
               "default": ""
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "tamanho_pagina",
               "label": "Tamanho pagina",
               "required": false,
@@ -1261,6 +1333,15 @@
               "required": false,
               "advanced": false,
               "help": "Nome do magistrado (exato, em maiúsculas).",
+              "type": "text",
+              "default": ""
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
               "type": "text",
               "default": ""
             },
@@ -1416,6 +1497,15 @@
               "default": ""
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "tamanho_pagina",
               "label": "Tamanho pagina",
               "required": false,
@@ -1496,6 +1586,15 @@
                 "acordao"
               ],
               "default": "ementa"
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam: na busca categorizada, a lista completa não é pedida de novo, e na dividida por data, nem a janela completa. Cada retomada abre a sessão do captcha e pede a página 1 da busca. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
             },
             {
               "name": "tamanho_pagina",
@@ -1666,6 +1765,15 @@
               "default": "T"
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam; com auto_chunk, cada janela vai para a sua parte da pasta, e a janela completa não é pedida de novo. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "tipo_decisao",
               "label": "Tipo de decisao",
               "required": false,
@@ -1774,6 +1882,15 @@
               "required": false,
               "advanced": false,
               "help": null,
+              "type": "text",
+              "default": ""
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
               "type": "text",
               "default": ""
             },
@@ -1937,6 +2054,15 @@
               "required": false,
               "advanced": false,
               "help": null,
+              "type": "text",
+              "default": ""
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
               "type": "text",
               "default": ""
             },
@@ -2108,6 +2234,15 @@
               "default": ""
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "data_julgamento_fim",
               "label": "Julgamento - fim",
               "required": false,
@@ -2192,6 +2327,15 @@
               "required": false,
               "advanced": false,
               "help": null,
+              "type": "text",
+              "default": ""
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam; na busca dividida por data, a janela completa não é aberta de novo. Sem meio_tramitacao, cada meio grava na sua parte da pasta. Cada retomada abre de novo a busca de cada meio (três requisições), para ler o total de agora. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
               "type": "text",
               "default": ""
             },
@@ -2289,6 +2433,15 @@
               "default": ""
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "tipo",
               "label": "Tipo",
               "required": false,
@@ -2348,6 +2501,15 @@
               "help": null,
               "type": "checkbox",
               "default": false
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
             },
             {
               "name": "data_julgamento_fim",
@@ -2459,6 +2621,15 @@
                 "5"
               ],
               "default": "1"
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
             },
             {
               "name": "tipo_acordao",
@@ -2623,6 +2794,15 @@
               "default": ""
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "sistema",
               "label": "Sistema",
               "required": false,
@@ -2734,6 +2914,15 @@
               "default": ""
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "termo_exato",
               "label": "Termo exato",
               "required": false,
@@ -2831,6 +3020,15 @@
               "default": ""
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "data_julgamento_fim",
               "label": "Julgamento - fim",
               "required": false,
@@ -2906,6 +3104,15 @@
               "required": false,
               "advanced": false,
               "help": null,
+              "type": "text",
+              "default": ""
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
               "type": "text",
               "default": ""
             },
@@ -3013,6 +3220,15 @@
               "required": false,
               "advanced": false,
               "help": null,
+              "type": "text",
+              "default": ""
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
               "type": "text",
               "default": ""
             },
@@ -3158,6 +3374,15 @@
               "default": []
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam; com auto_chunk, cada janela vai para a sua parte da pasta, e a janela completa não é pedida de novo. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "tipo_decisao",
               "label": "Tipo de decisao",
               "required": false,
@@ -3246,6 +3471,15 @@
               "required": false,
               "advanced": false,
               "help": "Número CNJ formatado para filtrar uma instância especifica. Normalizado via clean_cnj antes do envio.",
+              "type": "text",
+              "default": ""
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam; com auto_chunk, cada janela vai para a sua parte da pasta, e a janela completa não é pedida de novo. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
               "type": "text",
               "default": ""
             },
@@ -3339,6 +3573,15 @@
               "default": "DESC"
             },
             {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
+            },
+            {
               "name": "soementa",
               "label": "Soementa",
               "required": false,
@@ -3416,6 +3659,15 @@
                 "RELEV"
               ],
               "default": "DESC"
+            },
+            {
+              "name": "retomada",
+              "label": "Retomada",
+              "required": false,
+              "advanced": false,
+              "help": "Pasta da coleta retomável. Cada página lida vai para ela, e repetir a chamada com os mesmos parâmetros e a mesma pasta baixa só as páginas que faltam. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+              "type": "text",
+              "default": ""
             },
             {
               "name": "soementa",

@@ -1931,8 +1931,13 @@
               "required": false,
               "advanced": false,
               "help": null,
-              "type": "text",
-              "default": ""
+              "type": "select",
+              "options": [
+                "Criminal",
+                "Civel",
+                "Cível"
+              ],
+              "default": "Criminal"
             },
             {
               "name": "data_publicacao_fim",
@@ -3850,6 +3855,15 @@
         "help": "Restringe a uma lista de processos (números CNJ separados por vírgula).",
         "type": "list",
         "default": []
+      },
+      {
+        "name": "retomada",
+        "label": "Retomada",
+        "required": false,
+        "advanced": false,
+        "help": "Pasta da coleta retomável. Cada busca vai para ela com o cursor search_after da seguinte, cada alias na sua parte, e repetir a chamada com os mesmos parâmetros e a mesma pasta continua de onde parou: o alias concluído não é pedido de novo, e o incompleto segue do cursor da última busca gravada. O retorno e o resultado do ColetaParcialError trazem a pasta inteira. Detalhes em docs/api-conventions.qmd, \"Resumable collection\".",
+        "type": "text",
+        "default": ""
       }
     ],
     "tribunais": [
